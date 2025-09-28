@@ -1,0 +1,96 @@
+<!----The type of document is html and the language used is english -->
+
+<!DOCTYPE html>
+<html lang="en">
+<!-----Head has a title which will add to the browser-->
+
+<head>
+    <title> Feedback Form </title>
+    <link rel="stylesheet" href="form.css">
+</head>
+
+<body>
+    <h1> Feedback Form </h1>
+    <!---<form> starts a form where user can enter an input
+     action tells where the form data is sent that is submit-feedback here.    
+      which is the server end point. 
+    method ="post" means when the form is submitted the data is send hidden in the 
+    request body like password.
+        
+        ---->
+    <div class="form">
+        <form action="/submit-feedback" method="post">
+
+            <fieldset>
+                <legend> Personal Information </legend>
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required
+                    minlength="1" maxlength="100">
+                <br> <br>
+
+                <label for="email">Email address:</label>
+                <input type="text" id="fullname" name="fullname" placeholder="thisisanexample@copy.com" required>
+                <br> <br>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required>
+
+                <br> <br>
+
+                <label for="category"> Feedback category</label>
+                <select id="category" name="category">
+                    <option value="suggestion">Suggestion</option>
+                    <option value="rating">Rating</option>
+                    <option value="question">Question</option>
+                </select>
+
+                <br> <br>
+                <p> Preferred Contact Method:</p>
+                <input type="radio" id="email" name="contact" value="email" checked>
+                <label for="email"> Email </label>
+
+                <input type="radio" id="phone" name="phone">
+                <label for="phone "> Phone</label>
+
+                <input type="radio" id="post" name="post">
+                <label for="post"> Post</label>
+
+                <br> <br>
+
+                <!--Additional Features of Interest (Checkboxes) -->
+                <h2> Additional Features of Interest </h2>
+                <label>
+                    <input type="checkbox" name="checkbox">
+                    <label for="replace order"> replace order</label>
+
+                    <input type="checkbox" name="checkbox">
+                    <label for="return request"> return request</label>
+
+                    <input type="checkbox" name="checkbox">
+                    <label for="refund status"> refund status</label>
+                </label>
+
+                <br> <br>
+                <br> <br>
+                <!--comment section for the feedback form-->
+                <h3> Comment Section </h3>
+                <label>
+                    <textarea id="feedback" name="feedback" rows="6" cols="12"
+                        placeholder="Please add your comments"></textarea>
+                    
+                </label>
+
+                <br> <br>
+
+                <button type="submit">submit</button>
+            </fieldset>
+        </form>
+    </div>
+    <footer>
+        <p> 2025 BuildAForm Page</p>
+    </footer>
+</body>
+
+
+
+</html>

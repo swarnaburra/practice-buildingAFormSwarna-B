@@ -1,0 +1,41 @@
+h1 {
+    font-style: italic;
+    color: aquamarine;
+
+
+
+}
+
+body {
+
+    background-color: palevioletred;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+
+
+.form {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 60vh;
+}
+
+h2 {
+
+    font-style: italic;
+    color: rgb(255, 178, 127);
+
+
+}
+
+h3 {
+
+    font-style: italic;
+    color: rgba(13, 17, 11, 0.758)8);
+
+
+}
